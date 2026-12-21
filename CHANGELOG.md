@@ -7,15 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.8.11] - 2026-12-21
+
 ### Changed
 
-- Update dashboard dependencies: Astro Check to 0.9.12, js-yaml to 5.5.0, and Radix UI Dialog, Scroll Area, and Tooltip to 1.3.1, 1.4.0, and 1.4.1 respectively.
-- Update documentation dependencies to Astro 7.5.1, Starlight 0.43.3, and Onest 5.3.2.
-- Update GitHub Actions: Node setup to 7.2.0, Docker login to 4.8.0, and GitHub Release to 3.0.6.
+- Update the dashboard's YAML parser to js-yaml 5.5.0.
 
 ### Fixed
 
-- Restore builds and automatic service descriptions by fetching the selfh.st directory from its source repository.
+- Restore automatic service descriptions by fetching the selfh.st directory from its source repository.
 
 ## [0.8.10] - 2026-10-29
 
