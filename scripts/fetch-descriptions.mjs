@@ -3,7 +3,8 @@ import path from 'node:path'
 
 const DATA_DIR = 'src/data'
 const OUTPUT_PATH = path.join(DATA_DIR, 'descriptions.json')
-const SOURCE_URLS = ['https://selfhst.github.io/cdn/directory/software.json', 'https://selfhst.github.io/cdn/directory/companions.json']
+const DIRECTORY_URL = 'https://raw.githubusercontent.com/selfhst/cdn/main/directory'
+const SOURCE_URLS = [`${DIRECTORY_URL}/software.json`, `${DIRECTORY_URL}/companions.json`]
 
 function normalize(value) {
   return value
@@ -38,7 +39,7 @@ async function main() {
   const sources = await Promise.all(
     SOURCE_URLS.map(async (url) => {
       const response = await fetch(url)
-      if (!response.ok) throw new Error(`selfh.st directory responded with ${response.status}`)
+      if (!response.ok) throw new Error(`selfh.st directory responded with ${response.status} for ${url}`)
       return parseDescriptions(await response.json())
     })
   )
