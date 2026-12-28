@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update the dashboard's Astro React integration to 7.1.11.
+- Update the documentation site to Astro 7.5.3 and the GitHub release action to 3.1.1.
+
 ## [0.8.12] - 2026-12-28
 
 ### Changed
